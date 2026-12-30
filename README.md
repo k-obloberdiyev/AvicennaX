@@ -67,6 +67,15 @@ On first start the app creates one admin account:
 
 ---
 
+## 👥 Contributors
+
+| Name | GitHub | Role | Contribution |
+|---|---|---|---|
+| Kamolbek Obloberdiyev | [@k-obloberdiyev](https://github.com/k-obloberdiyev) | Technical lead | AI and software: X-ray, CT and MRI models, testing, and the web app |
+| Baxodir Abdumalikov | [@WhiteboardML](https://github.com/WhiteboardML) | Software developer | Backend layers ([9c6bc9d](https://github.com/k-obloberdiyev/AvicennaX/commit/9c6bc9d)), inference and report services ([e6f5a36](https://github.com/k-obloberdiyev/AvicennaX/commit/e6f5a36)), statistics page ([93bb40c](https://github.com/k-obloberdiyev/AvicennaX/commit/93bb40c)) |
+
+---
+
 ## 📊 Project Presentation
 
 The slides for the National AI Hackathon in Navoi (August 2026):
@@ -210,8 +219,8 @@ A mark is not a diagnosis, and no mark does not mean the scan is normal.
 ## 🔬 Draft-Report Research Pipeline (MedGemma + consistency check)
 
 A research extension: MedGemma 1.5 4B drafts **Findings + Impression**. The app uses the model as Google published it;
-the code to fine-tune it with LoRA is ready, but **no fine-tuned model has been trained yet**.
-It compares the current X-ray with the prior study when one is given. The DenseNet classifier
+the code to fine-tune MedGemma with LoRA is ready but has not been run yet.
+The app compares the current X-ray with the prior study when one is given. The DenseNet classifier
 runs independently and its top finding is shown beside the draft. **Every output is a
 draft for a radiologist to edit, never a diagnosis.** Status and next steps are in
 [PROGRESS.md](PROGRESS.md).
@@ -305,7 +314,7 @@ are fitted on local X-rays.
 | MedGemma 1.5 | 0.78 |
 | DenseNet-121 (saw this dataset in training, so flattering) | 0.85 |
 
-**Not done yet:** fine-tuning, scores on MIMIC-CXR, comparison with a prior X-ray (IU X-ray has none), and a radiologist's review.
+**Not done yet:** fine-tuning MedGemma, scores on MIMIC-CXR, comparison with a prior X-ray (IU X-ray has none), and a radiologist's review.
 
 ### Limitations
 - **Not validated for clinical use.** Research prototype; the thresholds and flags have not been
